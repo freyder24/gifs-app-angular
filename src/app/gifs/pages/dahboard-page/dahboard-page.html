@@ -1,0 +1,15 @@
+<div
+    class="bg-slate-100 overflow-y-scroll w-screen h-screen antialiased text-slate-300 selection:bg-blue-600 selection:text-white">
+
+    <div class="flex flex-col relative w-screen">
+        <!-- Menu lateral -->
+        <app-side-menu />
+
+
+
+        <div class="ml-55 px-5 flex-1 h-full text-slate-800">
+            <!-- Aqui se muestran las rutas hijas -->
+            <router-outlet />
+        </div>
+    </div>
+</div>

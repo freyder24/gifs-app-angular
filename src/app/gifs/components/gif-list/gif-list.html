@@ -1,0 +1,9 @@
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+    <!-- Recorre cada gif y lo pasa al item -->
+    @for (gif of imageGifs(); track gif) {
+    <app-gif-list-item [imageUrl]="gif" />
+    }
+
+
+</div>
