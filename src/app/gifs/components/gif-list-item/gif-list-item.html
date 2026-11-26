@@ -1,0 +1,18 @@
+<!-- Card del GIF -->
+<div
+    class="bg-white rounded-xl shadow-md overflow-hidden border object-cover h-full w-full border-gray-200 hover:shadow-lg transition-shadow">
+    <!-- <img [src]="imageUrl()" class="w-full h-48 object-cover" alt="gif"> -->
+    <!-- <p> {{imageUrl.}} </p> -->
+    <img [src]="gif().url" [alt]="gif().altText || gif().title" class="w-full h-48 object-cover">
+    <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-gray-900">{{ gif().title }}</h3>
+        @if (gif().username) {
+        <p class="text-sm text-gray-600">&#64;{{ gif().username }}</p>
+        }
+        <p class="text-xs text-gray-500">{{ gif().width }} x {{ gif().height }} · {{ gif().rating }}</p>
+        @if (gif().giphyUrl) {
+        <a class="text-sm text-blue-600 hover:underline" [href]="gif().giphyUrl || '#'" target="_blank"
+            rel="noopener">Ver en Giphy</a>
+        }
+    </div>
+</div>

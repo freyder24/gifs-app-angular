@@ -1,4 +1,7 @@
 <div class="py-5">
     <!-- Pasa el signal al hijo -->
-    <app-gif-list [imageGifs]="images()" />
+    <!-- <app-gif-list [imageGifs]="images()" /> -->
+
+    <!-- Pasamos el signal con los GIFs ya mapeados, no la suscripción de loadTrendingGifs(). -->
+    <app-gif-list [imageGifs]="gifs()" />
 </div>

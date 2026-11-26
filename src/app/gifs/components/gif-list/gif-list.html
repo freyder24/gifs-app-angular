@@ -1,8 +1,11 @@
-<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
 
     <!-- Recorre cada gif y lo pasa al item -->
-    @for (gif of imageGifs(); track gif) {
-    <app-gif-list-item [imageUrl]="gif" />
+    @for (gif of imageGifs(); track gif.id) {
+    <!-- <app-gif-list-item [imageUrl]="gif" /> -->
+    <!-- gif.url ya es la URL de la imagen gracias al mapper. -->
+    <!-- Ahora se pasa el objeto Gif completo para usar título, nombre y extras. -->
+    <app-gif-list-item [gif]="gif" />
     }
 
 

@@ -15,6 +15,10 @@ export const routes: Routes = [
                 path: 'search',
                 loadComponent: () => import('./gifs/pages/search-page/search-page').then((c) => c.SearchPage)
             },
+            {
+                path: 'history/:query',
+                loadComponent: () => import('./gifs/pages/gif-history-page/gif-history-page').then((c) => c.GifHistoryPage)
+            },
             // Ruta por defecto: trending
             {
                 path: '**',

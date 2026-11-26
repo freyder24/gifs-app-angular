@@ -3,6 +3,8 @@ export const environment = {
 
     // API
     apiUrl: 'http://localhost:4200',
+    giphyApiKey: 'Y0dJvdQgXf1OwvBD1b91L8Tp3uZxu9Vr',
+    giphyUrl: 'https://api.giphy.com/v1',
 
     // Informacion de la aplicacion
     appName: 'GifsApp',

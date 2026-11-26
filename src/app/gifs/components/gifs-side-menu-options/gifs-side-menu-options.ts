@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Component, inject } from '@angular/core';
+import { RouterLink, RouterLinkActive } from '@angular/router';
+import { GifsService } from '../../services/gifs.service';
 
 export interface MenuOption {
   icon: string;
@@ -9,12 +10,19 @@ export interface MenuOption {
 }
 
 @Component({
-  imports: [RouterLink],
+  imports: [RouterLink, RouterLinkActive],
   selector: 'app-gifs-side-menu-options',
   styles: ``,
   templateUrl: './gifs-side-menu-options.html',
 })
 export class GifsSideMenuOptions {
+
+
+  gifsService = inject(GifsService);
+
+  searchHistory = this.gifsService.searchHistory;
+  searchHistoryKey = this.gifsService.searchHistoryKey;
+
 
   // Enlaces a rutas hijas
   menuOptions: MenuOption[] = [
